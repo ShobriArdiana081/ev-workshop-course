@@ -10,7 +10,7 @@
   'use strict';
 
   const WA_NUMBER = '6285770425717';
-  const WEB_APP_URL = 'PASTE_DEPLOYED_APPS_SCRIPT_WEB_APP_URL_HERE';
+  const WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbwgEnlgUSusQAngTl6724O0zwA5BoVIrXjYsEkOQTdovyV2tJUiKtQPMTwlu1Tli4G8Fg/exec';
   const STORAGE_KEY = 'bf_paid_attribution_v1';
   const ATTRIBUTION_TTL_DAYS = 30;
   const DEFAULT_MESSAGE =
