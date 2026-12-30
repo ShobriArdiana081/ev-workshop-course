@@ -140,11 +140,11 @@
             padding: 60px 0;
         }
         
-        #benefits .proof-grid {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            gap: 30px;
-        }
+     #benefits .proof-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
 
 @media (max-width: 768px) {
     #benefits .proof-grid {
@@ -359,52 +359,59 @@
             text-align: center;
         } 
 
-        
-         
-/* PREVIOUS TRAINING BATCHES */
-#training-proof .training-photo {
-    width: 100%;
-    margin-bottom: 35px;
-    text-align: center;
+/* PREVIOUS TRAINING BATCHES GALLERY */
+
+#benefits .training-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
 }
 
-#training-proof .training-photo:last-child {
-    margin-bottom: 0;
+#benefits .training-photo {
+    width: 100%;
+    margin: 0;
 }
 
-#training-proof .image-box {
+#benefits .training-gallery .image-box {
     width: 100%;
-    max-width: 800px;
-    height: 400px;
-    margin: 0 auto;
-    padding: 10px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    height: 220px;
+    max-width: none;
+    margin: 0;
+    padding: 8px;
     background: #e2e8f0;
     border-radius: 12px;
     overflow: hidden;
 }
 
-#training-proof .image-box img {
+#benefits .training-gallery .image-box img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     border-radius: 8px;
-} 
-
-/* PREVIOUS TRAINING BATCHES - COMPACT CONTAINER */
-#training-proof .risk-box {
-    padding: 20px;
 }
 
-#training-proof .training-photo {
-    margin-bottom: 25px;
-}
+/* MOBILE RESPONSIVE */
 
-#training-proof .training-photo:last-child {
-    margin-bottom: 0;
-}
+@media (max-width: 768px) {
+
+    #benefits .training-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        padding: 12px;
+    }
+
+    #benefits .training-gallery .image-box {
+        height: 150px;
+    }
+
+}        
+         
+
 
 
         /* RESPONSIVE */
