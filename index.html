@@ -474,6 +474,71 @@
                 padding: 30px;
             }
         }
+/* MOBILE TABLE RESPONSIVE */
+@media screen and (max-width: 768px) {
+
+    #program .table-wrapper {
+        overflow: visible;
+        box-shadow: none;
+        border-radius: 0;
+    }
+
+    #program table {
+        width: 100%;
+        min-width: 0 !important;
+        display: block;
+        border-collapse: separate;
+        border-spacing: 0;
+        background: transparent;
+    }
+
+    #program table thead {
+        display: none;
+    }
+
+    #program table tbody {
+        display: block;
+        width: 100%;
+    }
+
+    #program table tbody tr {
+        display: block;
+        width: 100%;
+        margin-bottom: 15px;
+        background: #ffffff !important;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+    }
+
+    #program table tbody td {
+        display: block;
+        width: 100%;
+        padding: 15px 18px;
+        text-align: left !important;
+        color: #222222 !important;
+        background: #ffffff !important;
+        border-bottom: none;
+        font-size: 15px;
+        line-height: 1.6;
+        overflow-wrap: break-word;
+    }
+
+    /* LABEL */
+    #program table tbody td:first-child {
+        font-weight: bold;
+        background: #eaf2ff !important;
+        color: #0f172a !important;
+        padding-bottom: 10px;
+    }
+
+    /* DESCRIPTION */
+    #program table tbody td:last-child {
+        padding-top: 10px;
+    }
+
+}
+        
     </style>
 </head>
 
