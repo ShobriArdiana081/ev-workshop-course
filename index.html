@@ -163,7 +163,25 @@
 
 @media (max-width: 768px) {
     #benefits .proof-grid {
-        grid-template-columns: 1fr;
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: 20px;
+    }
+
+    #benefits .proof-grid .proof-card {
+        grid-column: 1 / -1 !important;
+        width: 100% !important;
+        min-width: 0;
+        padding: 25px;
+    }
+
+    #benefits .proof-grid .proof-card h3 {
+        font-size: 20px;
+    }
+
+    #benefits .proof-grid .proof-card p {
+        font-size: 16px;
+        line-height: 1.7;
     }
 }
 
